@@ -18,14 +18,14 @@
   color: var(--contact-text);
   background:
     radial-gradient(
-      ellipse at 14% 8%,
+      ellipse min(33.333vw, 30rem) 30rem at 14% 16rem,
       rgba(47, 107, 255, 0.1),
-      transparent 30rem
+      transparent
     ),
     radial-gradient(
-      ellipse at 88% 35%,
+      ellipse min(31.111vw, 28rem) 28rem at 88% 68rem,
       rgba(60, 200, 255, 0.055),
-      transparent 28rem
+      transparent
     ),
     var(--contact-bg);
   font-family: var(--contact-display);
@@ -562,8 +562,6 @@
     min-height: 0;
     gap: 1rem;
     padding: 1.1rem;
-    border-radius: 0.7rem;
-    background: rgba(255, 255, 255, 0.035);
   }
 
   .contact-avatar {
@@ -581,7 +579,6 @@
   .contact-form {
     gap: 1rem;
     padding: 1.15rem;
-    border-radius: 0.8rem;
   }
 
   .contact-form label {
@@ -593,7 +590,6 @@
   .contact-form textarea {
     min-height: 3.25rem;
     padding: 0.8rem 0.85rem;
-    border-radius: 0.55rem;
     font-size: 0.95rem;
   }
 
@@ -603,7 +599,6 @@
 
   .contact-submit {
     min-height: 3.5rem;
-    border-radius: 0.55rem;
     font-size: 1rem;
   }
 
